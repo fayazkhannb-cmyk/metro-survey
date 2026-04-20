@@ -55,7 +55,6 @@
             box-shadow: 0 0 30px rgba(99, 102, 241, 0.6);
         }
         
-        /* Custom styling for datalist input text to ensure visibility */
         input::-webkit-calendar-picker-indicator {
             opacity: 1;
             cursor: pointer;
@@ -79,64 +78,21 @@
     </div>
 
     <datalist id="metro-stations">
-        <option value="Ameerpet">
-        <option value="Assembly">
-        <option value="Balanagar">
-        <option value="Begumpet">
-        <option value="Bharat Nagar">
-        <option value="Chaitanyapuri">
-        <option value="Chikkadpally">
-        <option value="Dilsukhnagar">
-        <option value="Durgam Cheruvu">
-        <option value="Erragadda">
-        <option value="ESI Hospital">
-        <option value="Gandhi Bhavan">
-        <option value="Gandhi Hospital">
-        <option value="Habsiguda">
-        <option value="HITEC City">
-        <option value="Irrum Manzil">
-        <option value="JBS Parade Ground">
-        <option value="JNTU College">
-        <option value="Jubilee Hills Check Post">
-        <option value="Khairatabad">
-        <option value="KPHB Colony">
-        <option value="Kukatpally">
-        <option value="Lakdikapul">
-        <option value="LB Nagar">
-        <option value="Madhapur">
-        <option value="Madhura Nagar">
-        <option value="Malakpet">
-        <option value="Mettuguda">
-        <option value="MG Bus Station">
-        <option value="Miyapur">
-        <option value="Moosapet">
-        <option value="Musarambagh">
-        <option value="Musheerabad">
-        <option value="Nagole">
-        <option value="Nampally">
-        <option value="Narayanaguda">
-        <option value="New Market">
-        <option value="NGRI">
-        <option value="Osmania Medical College">
-        <option value="Parade Ground">
-        <option value="Paradise">
-        <option value="Peddamma Temple">
-        <option value="Prakash Nagar">
-        <option value="Punjagutta">
-        <option value="Raidurg">
-        <option value="Rasoolpura">
-        <option value="Road No 5 Jubilee Hills">
-        <option value="RTC X Roads">
-        <option value="Secunderabad East">
-        <option value="Secunderabad West">
-        <option value="Shilparamam">
-        <option value="SR Nagar">
-        <option value="Stadium">
-        <option value="Sultan Bazaar">
-        <option value="Tarnaka">
-        <option value="Uppal">
-        <option value="Victoria Memorial">
-        <option value="Yusufguda">
+        <option value="Ameerpet"><option value="Assembly"><option value="Balanagar"><option value="Begumpet">
+        <option value="Bharat Nagar"><option value="Chaitanyapuri"><option value="Chikkadpally"><option value="Dilsukhnagar">
+        <option value="Durgam Cheruvu"><option value="Erragadda"><option value="ESI Hospital"><option value="Gandhi Bhavan">
+        <option value="Gandhi Hospital"><option value="Habsiguda"><option value="HITEC City"><option value="Irrum Manzil">
+        <option value="JBS Parade Ground"><option value="JNTU College"><option value="Jubilee Hills Check Post">
+        <option value="Khairatabad"><option value="KPHB Colony"><option value="Kukatpally"><option value="Lakdikapul">
+        <option value="LB Nagar"><option value="Madhapur"><option value="Madhura Nagar"><option value="Malakpet">
+        <option value="Mettuguda"><option value="MG Bus Station"><option value="Miyapur"><option value="Moosapet">
+        <option value="Musarambagh"><option value="Musheerabad"><option value="Nagole"><option value="Nampally">
+        <option value="Narayanaguda"><option value="New Market"><option value="NGRI"><option value="Osmania Medical College">
+        <option value="Parade Ground"><option value="Paradise"><option value="Peddamma Temple"><option value="Prakash Nagar">
+        <option value="Punjagutta"><option value="Raidurg"><option value="Rasoolpura"><option value="Road No 5 Jubilee Hills">
+        <option value="RTC X Roads"><option value="Secunderabad East"><option value="Secunderabad West"><option value="Shilparamam">
+        <option value="SR Nagar"><option value="Stadium"><option value="Sultan Bazaar"><option value="Tarnaka">
+        <option value="Uppal"><option value="Victoria Memorial"><option value="Yusufguda">
     </datalist>
 
     <div class="max-w-3xl mx-auto">
@@ -179,7 +135,16 @@
                     </div>
 
                     <div class="question-group mb-6">
-                        <label class="block text-sm font-medium text-slate-300 mb-2">From where do you start your journey? (e.g.: place)</label>
+                        <label class="block text-sm font-medium text-slate-300 mb-2">Time it takes to travel between the origin and destination station</label>
+                        <div class="flex items-center">
+                            <input type="number" name="Total_Travel_Time_Mins" placeholder="0" class="w-24 rounded-lg px-4 py-3 text-sm text-center">
+                            <span class="ml-3 text-slate-400 text-sm">mins</span>
+                        </div>
+                        <p class="error-msg text-red-400 text-xs mt-2 hidden font-medium">⚠️ Please enter the travel time.</p>
+                    </div>
+
+                    <div class="question-group mb-6">
+                        <label class="block text-sm font-medium text-slate-300 mb-2">From where do you start your journey? (e.g.: Ameerpet, Mani Konda....)</label>
                         <input type="text" name="Starting_Location" placeholder="Enter starting location" class="w-full rounded-lg px-4 py-3 text-sm">
                         <p class="error-msg text-red-400 text-xs mt-2 hidden font-medium">⚠️ Please fill in this question.</p>
                     </div>
@@ -244,7 +209,7 @@
                     </div>
 
                     <div class="question-group mb-6">
-                        <label class="block text-sm font-medium text-slate-300 mb-2">Where do you want to go? (e.g.,Hyderabad central university, Charminar)</label>
+                        <label class="block text-sm font-medium text-slate-300 mb-2">Where do you want to go? (e.g., Hyderabad central university, Charminar)</label>
                         <input type="text" name="Destination_Location" placeholder="Enter destination location" class="w-full rounded-lg px-4 py-3 text-sm">
                         <p class="error-msg text-red-400 text-xs mt-2 hidden font-medium">⚠️ Please fill in this question.</p>
                     </div>
@@ -287,15 +252,6 @@
                             <span class="ml-3 text-slate-400 text-sm">mins</span>
                         </div>
                         <p class="error-msg text-red-400 text-xs mt-2 hidden font-medium">⚠️ Please enter the time in minutes.</p>
-                    </div>
-
-                    <div class="question-group mb-6">
-                        <label class="block text-sm font-medium text-slate-300 mb-2">Time it takes to travel between the origin and destination station</label>
-                        <div class="flex items-center">
-                            <input type="number" name="Total_Travel_Time_Mins" placeholder="0" class="w-24 rounded-lg px-4 py-3 text-sm text-center">
-                            <span class="ml-3 text-slate-400 text-sm">mins</span>
-                        </div>
-                        <p class="error-msg text-red-400 text-xs mt-2 hidden font-medium">⚠️ Please enter the travel time.</p>
                     </div>
                 </div>
                 
@@ -356,7 +312,7 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
                         <div class="question-group">
                             <label class="block text-sm font-medium text-slate-300 mb-2">Age</label>
-                            <select name="Age" class="w-full rounded-lg px-4 py-3 text-sm">
+                            <select name="Age" id="age-select" class="w-full rounded-lg px-4 py-3 text-sm">
                                 <option value="" disabled selected>Select age range...</option>
                                 <option value="<18">&lt; 18</option>
                                 <option value="18-25">18 - 25</option>
@@ -369,12 +325,13 @@
                         </div>
                         <div class="question-group">
                             <label class="block text-sm font-medium text-slate-300 mb-2">Gender</label>
-                            <select name="Gender" class="w-full rounded-lg px-4 py-3 text-sm">
+                            <select name="Gender" id="gender-select" class="w-full rounded-lg px-4 py-3 text-sm mb-2" onchange="toggleGenderInput()">
                                 <option value="" disabled selected>Select gender...</option>
                                 <option value="Male">Male</option>
                                 <option value="Female">Female</option>
-                                <option value="Prefer not to say">Prefer not to say</option>
+                                <option value="Other">Other / Specify</option>
                             </select>
+                            <input type="text" id="gender-other-input" placeholder="Please specify..." class="w-full rounded-lg px-4 py-3 text-sm hidden">
                             <p class="error-msg text-red-400 text-xs mt-2 hidden font-medium">⚠️ Please fill in this question.</p>
                         </div>
                     </div>
@@ -452,8 +409,7 @@
                     <p class="text-slate-400 text-sm mb-6">Please verify your responses below. You can go back to edit or save your progress before submitting.</p>
                     
                     <div id="preview-container" class="space-y-4 max-h-[50vh] overflow-y-auto pr-2 custom-scrollbar">
-                        </div>
-
+                    </div>
                 </div>
 
                 <div class="flex flex-col sm:flex-row justify-between items-center mt-8 space-y-4 sm:space-y-0 gap-4">
@@ -461,9 +417,6 @@
                         Edit Details
                     </button>
                     <div class="flex flex-col sm:flex-row w-full sm:w-auto gap-4">
-                        <button type="button" onclick="saveDraft()" class="bg-teal-600 hover:bg-teal-500 text-white font-medium py-3 px-8 rounded-lg transition-colors w-full sm:w-auto">
-                            Save Draft
-                        </button>
                         <button type="button" onclick="submitForm()" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-4 px-10 rounded-full shadow-lg shadow-indigo-500/30 transition-all duration-300 transform hover:-translate-y-1 hover:scale-105 w-full sm:w-auto">
                             Final Submit
                         </button>
@@ -472,24 +425,42 @@
             </div>
 
             <div id="success-screen" class="step-section hidden text-center">
-                <div class="glass-card rounded-2xl p-10 md:p-16 shadow-2xl flex flex-col items-center justify-center relative overflow-hidden">
+                <div class="glass-card rounded-2xl p-8 md:p-12 shadow-2xl flex flex-col items-center justify-center relative overflow-hidden">
                     
-                    <div class="w-24 h-24 bg-indigo-500/20 rounded-full flex items-center justify-center mb-8 border border-indigo-500/30">
-                        <svg class="w-12 h-12 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <div class="w-20 h-20 bg-indigo-500/20 rounded-full flex items-center justify-center mb-6 border border-indigo-500/30">
+                        <svg class="w-10 h-10 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path>
                         </svg>
                     </div>
                     
-                    <h2 class="text-3xl md:text-5xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 to-purple-400">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-3 bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 to-purple-400">
                         Thank you!
                     </h2>
-                    <p class="text-slate-300 text-xl mb-10 max-w-md leading-relaxed">
+                    <p class="text-slate-300 text-lg mb-8 max-w-md leading-relaxed">
                         Your survey has been submitted successfully.
                     </p>
-                    
-                    <div class="inline-flex items-center gap-3 bg-slate-800/80 px-6 py-3 rounded-full border border-white/10 shadow-inner">
-                        <div class="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
-                        <span class="text-indigo-300 font-bold tracking-widest text-sm">HYD METRO</span>
+
+                    <div id="share-youth" class="hidden w-full max-w-sm mx-auto bg-slate-800/60 p-6 rounded-xl border border-pink-500/30">
+                        <p class="text-indigo-200 mb-4 font-medium">Since you're young and exploring the city...</p>
+                        <button type="button" onclick="shareLink('Hey babe, help my NICMAR friend out with this Metro survey! 🚇❤️', 'https://fayazkhannb-cmyk.github.io/metro-survey/')" class="bg-pink-600 hover:bg-pink-500 text-white font-semibold py-3 px-6 rounded-lg w-full mb-4 transition-colors flex items-center justify-center gap-2 shadow-lg shadow-pink-500/20">
+                            <span>💌 Share to your GF / BF</span>
+                        </button>
+                        <button type="button" onclick="showForeverAloneQuote()" class="text-slate-400 hover:text-pink-300 text-sm transition-colors underline underline-offset-4">
+                            I do not have a GF / BF 🥲
+                        </button>
+                        <div id="funny-quote" class="hidden mt-5 p-4 bg-slate-900/50 rounded-lg text-amber-300 font-medium italic text-sm leading-relaxed border border-amber-500/20"></div>
+                    </div>
+
+                    <div id="share-adult" class="hidden w-full max-w-sm mx-auto bg-slate-800/60 p-6 rounded-xl border border-indigo-500/30">
+                        <p class="text-indigo-200 mb-4 font-medium">Help us reach more commuters!</p>
+                        <button type="button" onclick="shareLink('Please take a minute to fill out this Hyderabad Metro survey for a university research project! 🚇', 'https://fayazkhannb-cmyk.github.io/metro-survey/')" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold py-3 px-6 rounded-lg w-full transition-colors flex items-center justify-center gap-2 shadow-lg shadow-indigo-500/20">
+                            <span>📢 Share with Friends & Family</span>
+                        </button>
+                    </div>
+
+                    <div class="mt-12 pt-6 border-t border-white/10 w-full text-xs text-slate-400">
+                        <p class="font-medium tracking-wide">Survey Conducted by Students from NICMAR University of Construction Studies, Telangana</p>
+                        <p class="mt-2">Mail: <a href="mailto:H2560103@student.nicmar.ac.in" class="text-indigo-400 hover:text-indigo-300 transition-colors">H2560103@student.nicmar.ac.in</a></p>
                     </div>
 
                 </div>
@@ -500,18 +471,24 @@
 
     <script>
         let currentStep = 1;
-        const totalSteps = 4; // Not counting success screen
+        const totalSteps = 4;
 
         document.addEventListener('DOMContentLoaded', () => {
-            // Animate Header on load
-            gsap.to(".header-anim", {
-                y: 0,
-                opacity: 1,
-                duration: 0.8,
-                ease: "power3.out"
-            });
+            gsap.to(".header-anim", { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" });
             showStep(currentStep);
         });
+
+        // Toggle custom gender input
+        function toggleGenderInput() {
+            const select = document.getElementById('gender-select');
+            const input = document.getElementById('gender-other-input');
+            if (select.value === 'Other') {
+                input.classList.remove('hidden');
+            } else {
+                input.classList.add('hidden');
+                input.value = ''; // clear it out
+            }
+        }
 
         // Validation Logic
         function validateCurrentStep(step) {
@@ -520,18 +497,16 @@
             const questionGroups = stepContainer.querySelectorAll('.question-group');
 
             questionGroups.forEach(group => {
-                // SKIP validation if the question group is hidden dynamically
                 if (group.classList.contains('hidden')) return;
 
                 const errorMsg = group.querySelector('.error-msg');
                 let groupValid = false;
 
-                // Grab all possible inputs in this question block
-                const textNumInput = group.querySelector('input[type="text"], input[type="number"]');
+                // Look only for inputs that are NOT hidden via our tailwind class
+                const textNumInput = Array.from(group.querySelectorAll('input[type="text"], input[type="number"]')).find(el => !el.classList.contains('hidden'));
                 const selectInput = group.querySelector('select');
                 const checkRadios = group.querySelectorAll('input[type="radio"], input[type="checkbox"]');
 
-                // Check which input type exists and if it has a value
                 if (textNumInput) {
                     if (textNumInput.value.trim() !== '') groupValid = true;
                 } else if (selectInput) {
@@ -542,7 +517,6 @@
                     groupValid = true; 
                 }
 
-                // Show or hide the warning message based on validity
                 if (!groupValid) {
                     errorMsg.classList.remove('hidden');
                     isValid = false;
@@ -559,7 +533,6 @@
             const overlay = document.getElementById('train-transition-overlay');
             overlay.classList.remove('hidden');
 
-            // Slide train from off-screen left to off-screen right
             gsap.fromTo("#metro-train", 
                 { x: "-100vw" }, 
                 { 
@@ -577,7 +550,7 @@
         function updateIndicators(step) {
             for (let i = 1; i <= totalSteps; i++) {
                 const indicator = document.getElementById(`indicator-${i}`);
-                if(!indicator) continue; // Skip if indicator doesn't exist
+                if(!indicator) continue; 
                 if (i === step) {
                     indicator.classList.add('text-indigo-400', 'font-semibold');
                     indicator.classList.remove('text-slate-500', 'text-slate-300');
@@ -592,21 +565,14 @@
         }
 
         function showStep(step) {
-            document.querySelectorAll('.step-section').forEach(el => {
-                el.classList.add('hidden');
-            });
+            document.querySelectorAll('.step-section').forEach(el => el.classList.add('hidden'));
             
             const target = document.getElementById(`step-${step}`);
             if(target) {
                 target.classList.remove('hidden');
                 updateIndicators(step);
-
-                gsap.fromTo(target, 
-                    { y: 30, opacity: 0 }, 
-                    { y: 0, opacity: 1, duration: 0.6, ease: "power2.out" }
-                );
+                gsap.fromTo(target, { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power2.out" });
             }
-            
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
@@ -627,7 +593,7 @@
                 hasQuestions = true;
             } else {
                 qWorkEdu.classList.add('hidden');
-                qWorkEdu.querySelector('select').value = ''; // Reset if hidden
+                qWorkEdu.querySelector('select').value = '';
             }
 
             if (purpRec) {
@@ -635,7 +601,7 @@
                 hasQuestions = true;
             } else {
                 qRec.classList.add('hidden');
-                qRec.querySelector('select').value = ''; // Reset if hidden
+                qRec.querySelector('select').value = '';
             }
 
             if (!hasQuestions) {
@@ -650,7 +616,6 @@
             const previewContainer = document.getElementById('preview-container');
             previewContainer.innerHTML = ''; 
 
-            // Target all question groups that are NOT hidden from Steps 1 to 3
             const visibleGroups = document.querySelectorAll('.step-section:not(#step-4):not(#success-screen) .question-group:not(.hidden)');
 
             visibleGroups.forEach(group => {
@@ -659,11 +624,14 @@
                 const questionText = labelElement.innerText;
                 let answerText = '<span class="text-slate-500 italic">Not provided</span>';
 
-                const textInput = group.querySelector('input[type="text"], input[type="number"]');
+                // Look for standard inputs
+                const textInput = group.querySelector('input[type="text"]:not(.hidden), input[type="number"]');
                 const selectInput = group.querySelector('select');
                 const checkedBoxes = group.querySelectorAll('input[type="radio"]:checked, input[type="checkbox"]:checked');
 
-                if (textInput && textInput.value.trim() !== '') {
+                if (selectInput && selectInput.name === 'Gender' && selectInput.value === 'Other') {
+                    answerText = document.getElementById('gender-other-input').value;
+                } else if (textInput && textInput.value.trim() !== '') {
                     answerText = textInput.value;
                 } else if (selectInput && selectInput.value !== '') {
                     answerText = selectInput.value;
@@ -683,16 +651,8 @@
 
         function nextStep() {
             if (validateCurrentStep(currentStep)) {
-                
-                // Logic hook before transitioning to Step 2
-                if (currentStep === 1) {
-                    prepareDynamicStep2();
-                }
-
-                // Logic hook before transitioning to Step 4 (Preview)
-                if (currentStep === 3) {
-                    generatePreview();
-                }
+                if (currentStep === 1) prepareDynamicStep2();
+                if (currentStep === 3) generatePreview();
 
                 if (currentStep < totalSteps) {
                     triggerMetroAnimation(() => {
@@ -702,9 +662,7 @@
                 }
             } else {
                 const firstError = document.querySelector(`#step-${currentStep} .error-msg:not(.hidden)`);
-                if(firstError) {
-                    firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }
+                if(firstError) firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }
         }
 
@@ -715,39 +673,70 @@
             }
         }
 
-        function saveDraft() {
-            alert('Survey answers have been saved as a draft.');
+        // Fun Share Logic!
+        function shareLink(text, url) {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Metro Transit Survey',
+                    text: text,
+                    url: url
+                }).catch(console.error);
+            } else {
+                // Fallback for desktop browsers
+                navigator.clipboard.writeText(text + " " + url);
+                alert("Link copied to clipboard! Paste it to share.");
+            }
+        }
+
+        function showForeverAloneQuote() {
+            const quotes = [
+                "Being single saves money for more Metro tickets! 🎟️💸",
+                "Who needs a relationship when the Metro arrives every 5 minutes? 🚇💨",
+                "Your soulmate is probably stuck in Ameerpet traffic right now. 🚦🤪",
+                "It's okay, Biryani never breaks your heart. 🥘❤️",
+                "Single? More like 'In a committed relationship with independence'. 👑😎"
+            ];
+            const quoteEl = document.getElementById('funny-quote');
+            quoteEl.innerText = quotes[Math.floor(Math.random() * quotes.length)];
+            
+            // Nice little pop-in animation
+            quoteEl.classList.remove('hidden');
+            gsap.fromTo(quoteEl, {scale: 0.8, opacity: 0}, {scale: 1, opacity: 1, duration: 0.5, ease: "back.out(2)"});
         }
 
         function submitForm() {
-            // 1. Grab the form data
             const form = document.getElementById('surveyForm');
             const formData = new FormData(form);
             
-            // 2. Your live Google Apps Script Web App URL
+            // Merge custom gender into the main Gender key so Google Sheets stays clean!
+            if (formData.get('Gender') === 'Other') {
+                formData.set('Gender', document.getElementById('gender-other-input').value);
+            }
+
             const scriptURL = 'https://script.google.com/macros/s/AKfycbwilzuJBejuca16GNBvyoXCFJzUB5QvecFnS7LZvNTKtoOC5me8uO8SjKWKkFfu1Hat/exec';
 
-            // Change submit button state
             const submitBtn = document.querySelector('button[onclick="submitForm()"]');
             const originalText = submitBtn.innerText;
             submitBtn.innerText = 'Submitting...';
             submitBtn.disabled = true;
 
-            // 3. Trigger the train animation, then send the data
             triggerMetroAnimation(() => {
-                
-                // Use Fetch API to automatically log the data to Google Sheets
                 fetch(scriptURL, { method: 'POST', body: formData })
                     .then(response => {
-                        // Hide all steps and header
                         document.querySelectorAll('.step-section').forEach(el => el.classList.add('hidden'));
                         document.getElementById('main-header').classList.add('hidden');
 
-                        // Show the success screen
+                        // Set up the correct share block based on Age
+                        const ageVal = document.getElementById('age-select').value;
+                        if (ageVal === '<18' || ageVal === '18-25') {
+                            document.getElementById('share-youth').classList.remove('hidden');
+                        } else {
+                            document.getElementById('share-adult').classList.remove('hidden');
+                        }
+
                         const successScreen = document.getElementById('success-screen');
                         successScreen.classList.remove('hidden');
 
-                        // Pop-in animation for the success card
                         gsap.fromTo(successScreen, 
                             { scale: 0.9, opacity: 0 }, 
                             { scale: 1, opacity: 1, duration: 0.6, ease: "back.out(1.5)" }
